@@ -1,0 +1,31 @@
+Section 1: General Awareness
+What is web development, and why is it essential in the internet?
+Web development is the process of building applications and websites that run in browsers and on servers. It's essential because the web is the primary platform for delivering software to users globally — it runs in any browser without requiring installation, works across devices, and connects billions of people. Without web development, we wouldn't have the apps we use daily: email, social networks, productivity tools, banking platforms.
+
+What does HTML stand for, and what is its primary purpose?
+HTML stands for HyperText Markup Language. Its primary purpose is to structure and define the content of a web page — headings, paragraphs, lists, forms, images, links. HTML gives meaning to the raw content; it tells the browser "this is a button," "this is a heading," "this is a form field." Without HTML, there's no structure for the browser to display.
+
+Section 2: Familiarity with CSS
+What is CSS used for in web development?
+CSS (Cascading Style Sheets) is used to style and layout HTML elements. It controls colors, fonts, spacing, positioning, responsiveness to different screen sizes, and visual effects like hover states and animations. CSS separates structure (HTML) from appearance (CSS), which makes code cleaner and easier to maintain. I've used CSS daily — both plain CSS and frameworks like Tailwind and Bootstrap — to build responsive interfaces across my projects.
+
+Section 3: JavaScript and Its Importance
+What is JavaScript, and why is it crucial for building interactive websites?
+JavaScript is a programming language that runs in the browser and on servers (Node.js). It's crucial because it's the only language that runs natively in all browsers, making it the standard for interactivity on the web. Without JavaScript, web pages are static — you can't respond to user clicks, validate forms, fetch data from a server, or animate elements. JavaScript lets you build dynamic, responsive experiences. 
+
+Section 4: Introduction to React and Node.js
+What are React and Node.js commonly used for?
+React is a JavaScript library for building user interfaces. It lets you break a UI into reusable components, manage state efficiently, and update the page when data changes without reloading. React is used for everything from single-page applications (SPAs) to mobile apps.
+
+Node.js is a JavaScript runtime that runs outside the browser — on servers. It lets you use JavaScript to build backend services, APIs, databases, file servers, and everything else that traditionally required languages like Python or Java.
+
+Section 5: Bonus — Learning Intentions
+Why do you want to learn web development, and what do you hope to achieve?
+I'm enrolling in this formal program because I want to deepen my understanding of foundational web technologies and software engineering principles at an academic level. My hands-on experience has taught me how to build things; I want to understand why certain architectures, patterns, and design decisions are correct — the theory underneath the practice.
+
+My goal is to:
+Solidify my understanding of web development fundamentals and best practices
+Build expertise in full-stack architecture and system design
+Transition from "developer who ships code" to "engineer who designs systems"
+Eventually move into technical leadership and mentoring
+By the end of this course, I aim to have a formal qualification (MSc in Software Engineering) and a deeper understanding of the principles that make web applications maintainable, scalable, and reliable.
